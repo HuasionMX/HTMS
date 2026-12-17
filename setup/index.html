@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow">
+<meta http-equiv="Content-Security-Policy"
+content="default-src 'none'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<title>HTMS | Configuración inicial</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <div class="brand">HUASION MOTOR MEXICO</div>
+    <h1>HTMS</h1>
+    <p>Training Management System</p>
+</header>
+
+<main>
+<section>
+    <span class="tag">CONFIGURACIÓN INICIAL</span>
+    <h2>Prepara tu dispositivo</h2>
+    <p>Realiza esta configuración una sola vez para acceder
+    de forma segura a nuestra plataforma de capacitaciones.</p>
+
+    <div class="notice">
+        Conéctate a la red Wi-Fi autorizada de HUASION.
+        HTMS solamente está disponible desde la red interna.
+    </div>
+
+    <h3>1. Descarga el certificado</h3>
+
+    <p>Instalar este certificado implica confiar en la autoridad
+    certificadora interna de HUASION. En dispositivos personales,
+    la instalación es voluntaria. Si tienes dudas, consulta a IT
+    antes de continuar.</p>
+
+    <a class="button" href="HUASION_HTMS_CA.cer" download>
+        Descargar certificado HUASION
+    </a>
+
+    <details>
+        <summary>Verificar certificado</summary>
+        <p>Nombre del certificado:</p>
+<p><strong>Caddy Local Authority - 2026 ECC Root</strong></p>
+<p>Una CA raiz puede otorgar confianza a otros certificados
+emitidos por ella, no solamente al sitio HTMS.
+Verifica su huella con IT por un canal independiente
+antes de instalarla.</p>
+<p>Huella digital SHA-256:</p>
+        <code>D6D1B1837E6A785433F0F1CC8888D8D960DB41738E1D96D0E6635C2947662937</code>
+    </details>
+</section>
+
+<section>
+    <h3>2. Instala el certificado</h3>
+    <p>Selecciona tu dispositivo.</p>
+
+    <details>
+        <summary>Windows 10 / Windows 11</summary>
+        <ol>
+            <li>Abre el certificado descargado.</li>
+            <li>Selecciona Instalar certificado.</li>
+            <li>Selecciona Usuario actual.</li>
+            <li>Selecciona Colocar todos los certificados
+            en el siguiente almacén.</li>
+            <li>Selecciona Entidades de certificación
+            raíz de confianza.</li>
+            <li>Verifica el certificado y confirma la instalación.</li>
+            <li>Cierra y vuelve a abrir Chrome o Edge.</li>
+        </ol>
+    </details>
+
+    <details>
+        <summary>Android</summary>
+        <ol>
+            <li>Descarga el certificado.</li>
+            <li>Abre Ajustes y busca Certificado CA.</li>
+            <li>En Seguridad, busca Instalar certificado
+            desde almacenamiento.</li>
+            <li>Selecciona Certificado CA.</li>
+            <li>Selecciona HUASION_HTMS_CA.cer.</li>
+            <li>Confirma la instalación si estás de acuerdo.</li>
+            <li>Abre Chrome.</li>
+        </ol>
+        <p>Los nombres de los menús pueden variar según
+        el fabricante y la versión de Android.</p>
+    </details>
+
+    <details>
+        <summary>iPhone / iPad</summary>
+        <ol>
+            <li>Descarga el certificado utilizando Safari.</li>
+            <li>Abre Ajustes y busca Perfil descargado.</li>
+            <li>Si no aparece, revisa General,
+            VPN y gestión de dispositivos.</li>
+            <li>Instala el perfil del certificado.</li>
+            <li>Ve a General, Información y Ajustes
+            de confianza de certificados.</li>
+            <li>Habilita la confianza para la autoridad
+            certificadora de HTMS si estás de acuerdo.</li>
+            <li>Regresa a Safari.</li>
+        </ol>
+    </details>
+</section>
+
+<section>
+    <h3>3. Comprueba tu conexión</h3>
+
+    <p>Si instalaste correctamente el certificado y estás
+    conectado a la red interna, podrás abrir HTMS.</p>
+
+    <a class="button" href="https://192.168.1.127/login">
+        Abrir HTMS
+    </a>
+
+    <p>Si todavía no has activado tu cuenta, regresa
+    al correo de invitación y abre tu enlace personal.</p>
+
+    <div class="notice">
+        Si aparece una advertencia de seguridad,
+        no introduzcas tu contraseña. Contacta a IT.
+    </div>
+</section>
+
+<section>
+    <details>
+        <summary>¿Cómo retirar el certificado?</summary>
+        <p><strong>Windows:</strong> abre certmgr.msc,
+        entra en Entidades de certificación raíz de confianza
+        y elimina únicamente la CA de HTMS.</p>
+
+        <p><strong>Android:</strong> busca Credenciales de usuario
+        o Certificados de confianza en Ajustes y elimina
+        el certificado correspondiente a HTMS.</p>
+
+        <p><strong>iPhone:</strong> abre Ajustes, General,
+        VPN y gestión de dispositivos y elimina el perfil
+        del certificado de HTMS.</p>
+    </details>
+</section>
+</main>
+
+<footer>
+    HUASION Motor Mexico<br>
+    Information Technology | HTMS<br>
+    <a href="mailto:chris.romero@huasiontech.com">
+        Contactar a IT
+    </a>
+</footer>
+</body>
+</html>
